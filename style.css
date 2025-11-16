@@ -1,0 +1,31 @@
+:root{
+    --color1 : #2D3E40;
+    --color2 : #387373;
+    --color3 : #93BFB7;
+    --color4 : #97A6A0;
+    --color5 : #E4F2E7;
+    
+}
+body{
+    margin: 0%;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    padding: 100px;
+}
+
+div#content{
+    background: var(--color4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: auto;
+}
+div#contentDados{
+    background: var(--color3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
