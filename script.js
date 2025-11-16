@@ -15,8 +15,13 @@ let limpaformulario = (() => {
     inputCidade.value = ''
     inputEstado.value = '' 
 })
-
-inputCep.addEventListener('blur', () =>{ 
-    window.alert('focus out')
+// testa se o cep e valido
+// tirar qualquer coisa que não seja um numero
+// cofere a quantidae de caracteres
+inputCep.addEventListener('focusout', () =>{ 
+    // se estiver tudo certo, 
+    // pega os dados 
+    // prenche os inputs 
+    //bloqueia os outros inputs
 })
 
