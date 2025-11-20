@@ -25,6 +25,17 @@ let testeCep = (cep) => {
   }
 }
 
+let travaFormulario = (ativar) => {
+  inputEndereco.disabled = ativar
+  inputBairro.disabled = ativar
+  inputCidade.disabled = ativar
+  inputEstado.disabled = ativar
+}
+
+inputCep.addEventListener('input', () => {
+  travaFormulario(false);
+})
+
 inputCep.addEventListener('focusout', () => {
   let cep = testeCep(inputCep.value)
 
@@ -43,14 +54,8 @@ inputCep.addEventListener('focusout', () => {
         inputBairro.value = conteudo.bairro;
         inputCidade.value = conteudo.localidade;
         inputEstado.value = conteudo.estado;
+        travaFormulario(true);
     })
     .catch(() => window.alert('erro ao buscar cep'));
   }
 })
-
-// let travaFormulario = () => {
-//   inputEndereco
-//   inputBairro
-//   inputCidade
-//   inputEstado
-// }
